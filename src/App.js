@@ -2,6 +2,8 @@
 import "./App.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Routing from "./Layout/Routing";
+
+
 // import { Footer } from "./Components/Footer/Footer";
 
 function App() {
@@ -13,4 +15,3 @@ function App() {
   );
 }
 
-export default App;
